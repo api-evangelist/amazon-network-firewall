@@ -1,10 +1,13 @@
 aid: amazon-network-firewall
+
 name: Amazon Network Firewall
-description: >-
-  AWS Network Firewall is a stateful, managed, network firewall and intrusion detection and prevention service for your
-  virtual private cloud (VPC). It enables you to filter traffic at the perimeter of your VPC with a flexible rules
-  engine with support for thousands of custom rules.
+
+description: AWS Network Firewall is a stateful, managed, network firewall and intrusion detection and prevention service for your virtual private
+  cloud (VPC). It enables you to filter traffic at the perimeter of your VPC with a flexible rules engine with support for thousands of custom
+  rules.
+
 type: Index
+
 deliveryModel:
   model: saas
   open_source: false
@@ -17,6 +20,7 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 accessModel:
   pricing: paid
   onboarding: unknown
@@ -29,30 +33,167 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-network-firewall.png
+
 tags:
-  - Amazon Web Services
-  - Firewall
-  - Intrusion Detection
-  - Network Security
-  - VPC
+- Amazon Web Services
+- Firewall
+- Intrusion Detection
+- Network Security
+- VPC
 tags_raw:
-  - AWS
-  - Firewall
-  - Intrusion Detection
-  - Network Security
-  - VPC
+- AWS
+- Firewall
+- Intrusion Detection
+- Network Security
+- VPC
+
 url: https://raw.githubusercontent.com/api-evangelist/amazon-network-firewall/refs/heads/main/apis.yml
+
 created: '2026-03-16'
+
 modified: '2026-05-19'
+
 specificationVersion: '0.23'
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
+common:
+- type: Spectral
+  url: rules/amazon-network-firewall-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-network-firewall-rules.yml
+- type: Spectral
+  url: rules/amazon-network-firewall-jsonschema-spectral-rules.yml
+- type: JSONLD
+  url: json-ld/amazon-network-firewall-context.jsonld
+- type: Vocabulary
+  url: vocabulary/amazon-network-firewall-vocabulary.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: DataModel
+  url: data-model/amazon-network-firewall-data-model.yml
+- type: CLI
+  url: cli/amazon-network-firewall-cli.yml
+- type: Conventions
+  url: conventions/amazon-network-firewall-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Lifecycle
+  url: lifecycle/amazon-network-firewall-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-network-firewall-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-network-firewall-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-network-firewall-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-network-firewall-security.txt
+- type: WellKnown
+  url: well-known/amazon-network-firewall-well-known.yml
+- type: Hosts
+  url: hosts/amazon-network-firewall-hosts.yml
+- type: Vendors
+  url: vendors/amazon-network-firewall-vendors.yml
+- type: SDKs
+  url: packages/amazon-network-firewall-packages.yml
+- type: Packages
+  url: packages/amazon-network-firewall-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
+- type: Plans
+  url: plans/amazon-network-firewall-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/amazon-network-firewall-rate-limits.yml
+- type: FinOps
+  url: finops/amazon-network-firewall-finops.yml
+- type: CapabilityMap
+  url: capabilities/amazon-network-firewall-capability-edges.yml
+  name: Amazon Network Firewall Business Capability Map
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/amazon-network-firewall/overview
+- type: AgenticAccess
+  url: agentic-access/amazon-network-firewall-agentic-access.yml
+- type: TrustCenter
+  url: security/amazon-network-firewall-trust-center.yml
+- type: VulnerabilityDisclosure
+  url: security/amazon-network-firewall-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/amazon-network-firewall-domain-security.yml
+- type: Authentication
+  url: authentication/amazon-network-firewall-authentication.yml
+- type: Portal
+  url: https://aws.amazon.com/network-firewall/
+- type: Website
+  url: https://aws.amazon.com/network-firewall/
+- type: Documentation
+  url: https://docs.aws.amazon.com/network-firewall/
+- type: TermsOfService
+  url: https://aws.amazon.com/service-terms/
+- type: PrivacyPolicy
+  url: https://aws.amazon.com/privacy/
+- type: Support
+  url: https://aws.amazon.com/premiumsupport/
+- type: Blog
+  url: https://aws.amazon.com/blogs/networking-and-content-delivery/tag/aws-network-firewall/
+- type: GitHubOrganization
+  url: https://github.com/aws
+- type: Console
+  url: https://console.aws.amazon.com/vpc/network-firewall/
+- type: Signup
+  url: https://portal.aws.amazon.com/billing/signup
+- type: Login
+  url: https://signin.aws.amazon.com/
+- type: StatusPage
+  url: https://health.aws.amazon.com/health/status
+- type: Contact
+  url: https://aws.amazon.com/contact-us/
+- type: SpectralRules
+  url: rules/amazon-network-firewall-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-network-firewall-vocabulary.yaml
+- type: JSONLD
+  url: json-ld/amazon-network-firewall-openapi-context.jsonld
+- type: JSONSchema
+  url: json-schema/openapi-action-definition-schema.json
+  title: Openapi Action Definition
+- type: JSONSchema
+  url: json-schema/openapi-action-name-schema.json
+  title: Openapi Action Name
+- type: JSONSchema
+  url: json-schema/openapi-address-definition-schema.json
+  title: Openapi Address Definition
+- type: JSONSchema
+  url: json-schema/openapi-address-schema.json
+  title: Openapi Address
+- type: JSONSchema
+  url: json-schema/openapi-addresses-schema.json
+  title: Openapi Addresses
+- type: Integrations
+  url: https://aws.amazon.com/partners/
+- type: UsageTerms
+  url: terms/amazon-network-firewall-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-network-firewall-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-network-firewall-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-network-firewall-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-network-firewall-ai-preferences.yml
+
 apis:
 - aid: amazon-network-firewall:amazon-network-firewall-aws-network-firewall-api
   name: Amazon Network Firewall AWS Network Firewall API
-  description: >-
-    The AWS Network Firewall API from Amazon Network Firewall — 36 operation(s) for aws network firewall.
+  description: The AWS Network Firewall API from Amazon Network Firewall — 36 operation(s) for aws network firewall.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags:
@@ -68,12 +209,22 @@ apis:
     url: https://aws.amazon.com/network-firewall/pricing/
   - type: FAQ
     url: https://aws.amazon.com/network-firewall/faqs/
-- aid: >-
-    amazon-network-firewall:amazon-network-firewall-network-firewall-transit-gateway-attachment-api
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-firewall-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-rule-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-rule-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-rule-group-metadata-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-firewall-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-rule-group-request-schema.json
+- aid: amazon-network-firewall:amazon-network-firewall-network-firewall-transit-gateway-attachment-api
   name: Amazon Network Firewall Network Firewall Network Firewall Transit Gateway Attachment API
-  description: >-
-    The Network Firewall Network Firewall Transit Gateway Attachment API from Amazon Network Firewall
-    — 3 operation(s) for network firewall network firewall transit gateway attachment.
+  description: The Network Firewall Network Firewall Transit Gateway Attachment API from Amazon Network Firewall — 3 operation(s) for network
+    firewall network firewall transit gateway attachment.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags: []
@@ -81,13 +232,22 @@ apis:
   - Network Firewall Network Firewall Transit Gateway Attachment
   properties:
   - type: OpenAPI
-    url: >-
-      openapi/amazon-network-firewall-network-firewall-transit-gateway-attachment-api-openapi.yml
+    url: openapi/amazon-network-firewall-network-firewall-transit-gateway-attachment-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-reject-network-firewall-transit-gateway-attachment-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-delete-network-firewall-transit-gateway-attachment-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-accept-network-firewall-transit-gateway-attachment-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-accept-network-firewall-transit-gateway-attachment-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-reject-network-firewall-transit-gateway-attachment-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-delete-network-firewall-transit-gateway-attachment-request-schema.json
 - aid: amazon-network-firewall:amazon-network-firewall-container-association-api
   name: Amazon Network Firewall Network Firewall Container Association API
-  description: >-
-    The Network Firewall Container Association API from Amazon Network Firewall — 5 operation(s) for network
-    firewall container association.
+  description: The Network Firewall Container Association API from Amazon Network Firewall — 5 operation(s) for network firewall container association.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags:
@@ -95,11 +255,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-network-firewall-container-association-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-container-association-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-container-association-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-container-association-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-container-association-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-container-association-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-list-container-associations-request-schema.json
 - aid: amazon-network-firewall:amazon-network-firewall-operations-api
   name: Amazon Network Firewall Network Firewall Operations API
-  description: >-
-    The Network Firewall Operations API from Amazon Network Firewall — 19 operation(s) for network firewall
-    operations.
+  description: The Network Firewall Operations API from Amazon Network Firewall — 19 operation(s) for network firewall operations.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags:
@@ -107,11 +277,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-network-firewall-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-list-flow-operation-results-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-flow-operation-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-list-flow-operation-results-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-list-flow-operations-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-start-flow-capture-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-proxy-rule-priorities-request-schema.json
 - aid: amazon-network-firewall:amazon-network-firewall-proxy-api
   name: Amazon Network Firewall Network Firewall Proxy API
-  description: >-
-    The Network Firewall Proxy API from Amazon Network Firewall — 5 operation(s) for network firewall
-    proxy.
+  description: The Network Firewall Proxy API from Amazon Network Firewall — 5 operation(s) for network firewall proxy.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags:
@@ -119,11 +299,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-network-firewall-proxy-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-proxy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-proxy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-proxy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-proxy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-proxy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-list-proxies-request-schema.json
 - aid: amazon-network-firewall:amazon-network-firewall-proxy-configuration-api
   name: Amazon Network Firewall Network Firewall Proxy Configuration API
-  description: >-
-    The Network Firewall Proxy Configuration API from Amazon Network Firewall — 5 operation(s) for network
-    firewall proxy configuration.
+  description: The Network Firewall Proxy Configuration API from Amazon Network Firewall — 5 operation(s) for network firewall proxy configuration.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags:
@@ -131,11 +321,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-network-firewall-proxy-configuration-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-proxy-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-proxy-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-proxy-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-proxy-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-proxy-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-list-proxy-configurations-request-schema.json
 - aid: amazon-network-firewall:amazon-network-firewall-proxy-rule-api
   name: Amazon Network Firewall Network Firewall Proxy Rule API
-  description: >-
-    The Network Firewall Proxy Rule API from Amazon Network Firewall — 4 operation(s) for network firewall
-    proxy rule.
+  description: The Network Firewall Proxy Rule API from Amazon Network Firewall — 4 operation(s) for network firewall proxy rule.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags:
@@ -143,11 +343,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-network-firewall-proxy-rule-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-proxy-rule-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-proxy-rule-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-proxy-rules-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-proxy-rule-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-proxy-rule-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-delete-proxy-rules-request-schema.json
 - aid: amazon-network-firewall:amazon-network-firewall-proxy-rule-group-api
   name: Amazon Network Firewall Network Firewall Proxy Rule Group API
-  description: >-
-    The Network Firewall Proxy Rule Group API from Amazon Network Firewall — 4 operation(s) for network
-    firewall proxy rule group.
+  description: The Network Firewall Proxy Rule Group API from Amazon Network Firewall — 4 operation(s) for network firewall proxy rule group.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags:
@@ -155,11 +365,22 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-network-firewall-proxy-rule-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-proxy-rule-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-proxy-rule-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-list-proxy-rule-groups-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-list-proxy-rule-groups-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-proxy-rule-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-delete-proxy-rule-group-request-schema.json
 - aid: amazon-network-firewall:amazon-network-firewall-vpc-endpoint-association-api
   name: Amazon Network Firewall Network Firewall Vpc Endpoint Association API
-  description: >-
-    The Network Firewall Vpc Endpoint Association API from Amazon Network Firewall — 4 operation(s) for
-    network firewall vpc endpoint association.
+  description: The Network Firewall Vpc Endpoint Association API from Amazon Network Firewall — 4 operation(s) for network firewall vpc endpoint
+    association.
   humanURL: https://aws.amazon.com/network-firewall/
   baseURL: https://network-firewall.amazonaws.com
   tags:
@@ -167,88 +388,57 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-network-firewall-vpc-endpoint-association-api-openapi.yml
-common:
-  - type: Plans
-    url: plans/amazon-network-firewall-plans-pricing.yml
-  - type: RateLimits
-    url: rate-limits/amazon-network-firewall-rate-limits.yml
-  - type: FinOps
-    url: finops/amazon-network-firewall-finops.yml
-  - type: CapabilityMap
-    url: capabilities/amazon-network-firewall-capability-edges.yml
-    name: Amazon Network Firewall Business Capability Map
-  - type: PostmanWorkspace
-    url: https://www.postman.com/kinlaneapi/amazon-network-firewall/overview
-  - type: AgenticAccess
-    url: agentic-access/amazon-network-firewall-agentic-access.yml
-  - type: TrustCenter
-    url: security/amazon-network-firewall-trust-center.yml
-  - type: VulnerabilityDisclosure
-    url: security/amazon-network-firewall-vulnerability-disclosure.yml
-  - type: DomainSecurity
-    url: security/amazon-network-firewall-domain-security.yml
-  - type: Authentication
-    url: authentication/amazon-network-firewall-authentication.yml
-  - type: Portal
-    url: https://aws.amazon.com/network-firewall/
-  - type: Website
-    url: https://aws.amazon.com/network-firewall/
-  - type: Documentation
-    url: https://docs.aws.amazon.com/network-firewall/
-  - type: TermsOfService
-    url: https://aws.amazon.com/service-terms/
-  - type: PrivacyPolicy
-    url: https://aws.amazon.com/privacy/
-  - type: Support
-    url: https://aws.amazon.com/premiumsupport/
-  - type: Blog
-    url: https://aws.amazon.com/blogs/networking-and-content-delivery/tag/aws-network-firewall/
-  - type: GitHubOrganization
-    url: https://github.com/aws
-  - type: Console
-    url: https://console.aws.amazon.com/vpc/network-firewall/
-  - type: Signup
-    url: https://portal.aws.amazon.com/billing/signup
-  - type: Login
-    url: https://signin.aws.amazon.com/
-  - type: StatusPage
-    url: https://health.aws.amazon.com/health/status
-  - type: Contact
-    url: https://aws.amazon.com/contact-us/
-  - type: SpectralRules
-    url: rules/amazon-network-firewall-spectral-rules.yml
-  - type: Vocabulary
-    url: vocabulary/amazon-network-firewall-vocabulary.yaml
-  - type: JSONLD
-    url: json-ld/amazon-network-firewall-openapi-context.jsonld
   - type: JSONSchema
-    url: json-schema/openapi-action-definition-schema.json
-    title: Openapi Action Definition
+    url: json-schema/amazon-network-firewall-list-vpc-endpoint-associations-request-schema.json
   - type: JSONSchema
-    url: json-schema/openapi-action-name-schema.json
-    title: Openapi Action Name
+    url: json-schema/amazon-network-firewall-list-vpc-endpoint-associations-response-schema.json
   - type: JSONSchema
-    url: json-schema/openapi-address-definition-schema.json
-    title: Openapi Address Definition
+    url: json-schema/amazon-network-firewall-create-vpc-endpoint-association-request-schema.json
   - type: JSONSchema
-    url: json-schema/openapi-address-schema.json
-    title: Openapi Address
+    url: json-schema/amazon-network-firewall-create-vpc-endpoint-association-response-schema.json
   - type: JSONSchema
-    url: json-schema/openapi-addresses-schema.json
-    title: Openapi Addresses
-  - type: Integrations
-    url: https://aws.amazon.com/partners/
+    url: json-schema/amazon-network-firewall-delete-vpc-endpoint-association-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-vpc-endpoint-association-response-schema.json
+- aid: amazon-network-firewall:amazon-network-firewall-firewall-policy-v2-api
+  name: Amazon Network Firewall Network Firewall Firewall Policy V2 API
+  description: The Network Firewall Firewall Policy V2 API from Amazon Network Firewall — 4 operation(s) for network firewall firewall policy
+    v2.
+  humanURL: https://aws.amazon.com/network-firewall/
+  baseURL: https://network-firewall.amazonaws.com
+  tags:
+  - Network Firewall Firewall Policy V2
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-network-firewall-firewall-policy-v2-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-firewall-policy-v2-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-firewall-policy-v2-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-firewall-policy-v2-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-describe-firewall-policy-v2-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-create-firewall-policy-v2-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-network-firewall-update-firewall-policy-v2-response-schema.json
+
 integrations:
-  - name: Partner Programs
-  - name: Resources
-  - name: Success Stories
-  - name: Work with an AWS Partner
-  - name: AWS Marketplace
-  - name: AWS Partner Central
-  - name: Partner Paths
-  - name: co-sell with AWS
-maintainers:
-  - FN: Kin Lane
-    email: kin@apievangelist.com
+- name: Partner Programs
+- name: Resources
+- name: Success Stories
+- name: Work with an AWS Partner
+- name: AWS Marketplace
+- name: AWS Partner Central
+- name: Partner Paths
+- name: co-sell with AWS
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 11
+  pass: local-v6

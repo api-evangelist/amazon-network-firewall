@@ -5,12 +5,24 @@ artifacts:
   agentic-access/amazon-network-firewall-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-network-firewall-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-network-firewall-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-network-firewall-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-network-firewall-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-network-firewall-x-amz-target-networkfirewall-20201112-associatefirewallpolicy-api.opencollection.json:
     method: unknown
     evidence: no authorship recorded
@@ -233,6 +245,24 @@ artifacts:
   collections/amazon-network-firewall.postman_collection.json:
     method: derived
     evidence: openapi/amazon-network-firewall
+  compliance/amazon-network-firewall-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-network-firewall-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-network-firewall-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-network-firewall-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-network-firewall-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-network-firewall-problem-types.yml:
+    method: searched
+    evidence: declared in the artifact
   examples/openapi-action-definition-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -959,13 +989,199 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-network-firewall-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/amazon-network-firewall-integration-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  json-ld/amazon-network-firewall-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
   json-ld/amazon-network-firewall-openapi-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-accept-network-firewall-transit-gateway-attachment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-accept-network-firewall-transit-gateway-attachment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-container-association-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-container-association-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-firewall-policy-v2-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-firewall-policy-v2-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-firewall-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-proxy-configuration-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-proxy-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-proxy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-proxy-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-proxy-rule-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-proxy-rule-group-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-proxy-rules-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-rule-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-vpc-endpoint-association-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-create-vpc-endpoint-association-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-delete-network-firewall-transit-gateway-attachment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-delete-network-firewall-transit-gateway-attachment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-delete-proxy-rule-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-delete-proxy-rules-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-delete-vpc-endpoint-association-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-container-association-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-firewall-policy-v2-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-firewall-policy-v2-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-flow-operation-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-proxy-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-proxy-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-proxy-rule-group-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-proxy-rule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-proxy-rule-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-rule-group-metadata-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-rule-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-describe-vpc-endpoint-association-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-container-associations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-flow-operation-results-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-flow-operation-results-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-flow-operations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-proxies-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-proxy-configurations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-proxy-rule-groups-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-proxy-rule-groups-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-vpc-endpoint-associations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-list-vpc-endpoint-associations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-reject-network-firewall-transit-gateway-attachment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-reject-network-firewall-transit-gateway-attachment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-start-flow-capture-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-container-association-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-container-association-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-firewall-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-firewall-policy-v2-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-firewall-policy-v2-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-proxy-configuration-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-proxy-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-proxy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-proxy-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-proxy-rule-priorities-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-proxy-rule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-proxy-rule-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-network-firewall-update-rule-group-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/openapi-action-definition-schema.json:
@@ -2411,7 +2627,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -2480,14 +2696,28 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-network-firewall-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-network-firewall-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-network-firewall-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-network-firewall-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-network-firewall-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-network-firewall-aws-network-firewall-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-network-firewall-container-association-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-network-firewall-firewall-policy-v2-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-network-firewall-network-firewall-transit-gateway-attachment-api-openapi.yml:
@@ -2511,6 +2741,12 @@ artifacts:
   openapi/amazon-network-firewall-vpc-endpoint-association-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-network-firewall-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-network-firewall-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-network-firewall-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -2622,10 +2858,19 @@ artifacts:
   ? postman/amazon-network-firewall-x-amz-target-networkfirewall-20201112-updatetlsinspectionconfiguration-api.postman_collection.json
   : method: unknown
     evidence: no authorship recorded
+  privacy/amazon-network-firewall-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-network-firewall-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
+  regulatory/amazon-network-firewall-regulatory-posture.yml:
+    method: unknown
+    evidence: no authorship recorded
   rules/amazon-network-firewall-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-network-firewall-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-network-firewall-spectral-rules.yml:
@@ -2640,12 +2885,40 @@ artifacts:
   security/amazon-network-firewall-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-network-firewall-inspect-firewall.md:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-network-firewall-update-rule-group.md:
+    method: generated
+    evidence: declared in the artifact
   sla/amazon-network-firewall-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/network-firewall-2020-11-12.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/network-firewall/service/2020-11-12/network-firewall-2020-11-12.json
+      (sha256 e5dfb001d05a, fetched 2026-11-11T21:13:18+00:00)
+  terms/amazon-network-firewall-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-network-firewall-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-network-firewall-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-network-firewall-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-network-firewall-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-network-firewall-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-network-firewall-well-known.yml:
     method: unknown
     evidence: no authorship recorded
