@@ -2627,7 +2627,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -2697,6 +2697,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-network-firewall-lifecycle.yml:
@@ -2892,9 +2895,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/amazon-network-firewall-update-rule-group.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/amazon-network-firewall-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/network-firewall-2020-11-12.json:
